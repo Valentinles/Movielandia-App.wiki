@@ -1,7 +1,7 @@
 # This is how Movielandia looks.
 
 ## Index page
-Shows random movies from the database on every refresh.
+> Shows random movies from the database on every refresh.
 [![index.jpg](https://i.postimg.cc/7L6pgC43/index.jpg)](https://postimg.cc/FYMWvH7z)
 
 ***
